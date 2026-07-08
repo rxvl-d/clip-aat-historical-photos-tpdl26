@@ -1,0 +1,13 @@
+collection,quadrant,n,pct,ndcg_at_10
+GermanColonial,HH,129,25.6,0.138
+GermanColonial,HL,120,23.9,0.030
+GermanColonial,LH,121,24.1,0.129
+GermanColonial,LL,133,26.4,0.053
+Sagarra,HH,45,27.6,0.241
+Sagarra,HL,36,22.1,0.046
+Sagarra,LH,36,22.1,0.117
+Sagarra,LL,46,28.2,0.092
+FAIR Photos,HH,30,25.6,0.457
+FAIR Photos,HL,28,23.9,0.118
+FAIR Photos,LH,28,23.9,0.280
+FAIR Photos,LL,31,26.5,0.142

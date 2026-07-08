@@ -1,0 +1,7 @@
+collection,metric,n,depth2_coef,depth2_p
+FAIR Photos,d_mean,108,-0.00137,0.2953
+FAIR Photos,sim_label,108,-8e-05,0.8915
+Sagarra,d_mean,153,-0.00033,0.6649
+Sagarra,sim_label,153,-0.00063,0.1007
+GermanColonial,d_mean,447,-0.00037,0.2971
+GermanColonial,sim_label,447,0.00017,0.5742

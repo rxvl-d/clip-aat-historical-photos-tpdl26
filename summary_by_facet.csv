@@ -1,0 +1,25 @@
+model,facet,n,recall@1,recall@5,recall@10,ndcg@1,ndcg@5,ndcg@10
+zeroshot,Activities,54,0.0146,0.0552,0.1007,0.3148,0.2673,0.2513
+zeroshot,Agents,56,0.0112,0.0482,0.0625,0.0893,0.1036,0.0993
+zeroshot,Associated Concepts,23,0.0044,0.0188,0.0296,0.1739,0.1145,0.113
+zeroshot,Materials,16,0.0048,0.0173,0.0368,0.0625,0.0294,0.0343
+zeroshot,Objects,407,0.0074,0.0315,0.0594,0.1106,0.0991,0.1025
+zeroshot,Physical Attributes,1,0.0,0.0,0.0,0.0,0.0,0.0
+zeroshot,Styles and Periods,6,0.0,0.0,0.0,0.0,0.0,0.0
+zeroshot,Overall,563,0.0082,0.0341,0.0611,0.1279,0.1131,0.1137
+lora,Activities,54,0.0228,0.1377,0.2325,0.537,0.5542,0.5446
+lora,Agents,56,0.0161,0.0854,0.1395,0.25,0.2181,0.225
+lora,Associated Concepts,23,0.004,0.0434,0.1359,0.2174,0.26,0.2944
+lora,Materials,16,0.0024,0.0317,0.1267,0.125,0.1142,0.1565
+lora,Objects,407,0.0172,0.0694,0.1182,0.2359,0.2216,0.2191
+lora,Physical Attributes,1,0.0244,0.0732,0.0976,1.0,0.6399,0.4847
+lora,Styles and Periods,6,0.0139,0.0296,0.0372,0.1667,0.1741,0.126
+lora,Overall,563,0.0166,0.075,0.1314,0.2629,0.2519,0.2517
+progressive,Activities,54,0.0359,0.1411,0.2585,0.6481,0.5862,0.5806
+progressive,Agents,56,0.0324,0.1159,0.1844,0.3393,0.273,0.2803
+progressive,Associated Concepts,23,0.0264,0.1053,0.185,0.4783,0.4129,0.4027
+progressive,Materials,16,0.0093,0.1435,0.1969,0.125,0.2099,0.2017
+progressive,Objects,407,0.0171,0.0712,0.1303,0.2236,0.1979,0.2082
+progressive,Physical Attributes,1,0.0,0.0488,0.0488,0.0,0.3008,0.1952
+progressive,Styles and Periods,6,0.0076,0.0302,0.0954,0.1667,0.1805,0.1962
+progressive,Overall,563,0.0205,0.0853,0.1516,0.2824,0.2517,0.2587
